@@ -44,28 +44,8 @@ npm install
 
 npm run dev
 
-5) Enhancements you can add (incrementally):
-- Drag & drop ordering (react-beautiful-dnd or @dnd-kit)
-- Due dates & reminders
-- Categories / tags and filtering
-- Synchronize with a backend (Firebase, Supabase, or your own API)
-- Unit tests (Jest + React Testing Library)
-- Mobile-friendly optimizations & PWA support
-
-
-6) Accessibility checklist
-- Keyboard operable: add, edit, delete, toggle
-- Proper aria-labels on interactive controls
-- Focus management when opening editors or modals
-
-
-7) Production build
-npm run build
-
 
 --------------------------------------------------------------------------------
 Notes
 - This sample focuses on clarity and basic best practices: localStorage persistence, small components, keyboard accessibility.
-- If you want, I can split this into multiple files (TodoItem.jsx, AddTodo.jsx, utils/useLocalStorage.js) and create a full repo structure for you.
-- Tell me which enhancements you want next and I'll produce code for them.
 */
