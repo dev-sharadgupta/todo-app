@@ -1,51 +1,124 @@
-/*
---------------------------------------------------------------------------------
-README- step-by-step (also provided in the project README when you create it)
---------------------------------------------------------------------------------
+# 📝 Todo App (React + Vite + Tailwind)
 
+A simple and modern Todo application built with **React**, **Vite**, and **Tailwind CSS**.
+This project demonstrates clean structure, local state management, and basic best practices.
 
-1) Create the project (recommended: Vite + React)
+---
 
+## 🚀 Getting Started
+
+### 1. Create the Project
+
+```bash
 npm create vite@latest my-todo -- --template react
 cd my-todo
 npm install
+```
 
+---
 
-2) (Optional but recommended) Install Tailwind for styling
+### 2. Install Tailwind CSS (Recommended)
 
+```bash
 npm install tailwindcss @tailwindcss/vite
+```
 
--- todo-app\vite.config.ts
-import tailwindcss from '@tailwindcss/vite'  // Import Tailwind
+#### Update `vite.config.ts`
 
+```ts
+import { defineConfig } from 'vite'
+import react from '@vitejs/plugin-react'
+import tailwindcss from '@tailwindcss/vite'
 
 export default defineConfig({
-  plugins: [react(),
-    tailwindcss(), // add tailwind here
+  plugins: [
+    react(),
+    tailwindcss() // Add Tailwind plugin
   ],
 })
+```
 
+---
 
--- todo-app\src\index.css
-@import "tailwindcss";  /* import css */
+### 3. Configure Tailwind
 
+#### Update `src/index.css`
 
--- install lucide-react icon library
+```css
+@import "tailwindcss";
+```
+
+---
+
+### 4. Install Icons (Optional)
+
+```bash
 npm install lucide-react
+```
 
--- run command 
-npm install
+---
 
+### 5. Replace App Component
 
-3) Replace src/App.jsx with the code in this file (or split into components if you prefer).
+Replace the contents of:
 
+```
+src/App.jsx
+```
 
-4) Run the dev server
+with the provided Todo App code.
 
+> 💡 Tip: You can split the code into smaller components (e.g., `TodoItem`, `TodoList`, `Header`) for better structure.
+
+---
+
+### 6. Run the Development Server
+
+```bash
 npm run dev
+```
 
+Open your browser and visit:
 
---------------------------------------------------------------------------------
-Notes
-- This sample focuses on clarity and basic best practices: localStorage persistence, small components, keyboard accessibility.
-*/
+```
+http://localhost:5173
+```
+
+---
+
+## ✨ Features
+
+* ✅ Add, delete, and toggle todos
+* 💾 Data persistence using `localStorage`
+* ⚡ Fast development with Vite
+* 🎨 Styled using Tailwind CSS
+* ⌨️ Keyboard-friendly interactions
+* 🧩 Component-based architecture
+
+---
+
+## 🛠 Tech Stack
+
+* React
+* Vite
+* Tailwind CSS
+* Lucide React (icons)
+
+---
+
+## 📌 Notes
+
+* This project focuses on **clarity and simplicity**
+* Uses **localStorage** for persistence (no backend)
+* Designed with **basic best practices** in mind
+* Easily extendable (add filters, backend, auth, etc.)
+
+## 📄 License
+
+This project is open-source and free to use.
+
+---
+
+## 🙌 Acknowledgements
+
+Built as a learning project to practice modern React development with clean structure and tooling.
